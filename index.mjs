@@ -5,8 +5,8 @@ import Table from 'cli-table3'
 const results = []
 
 async function benchmark(name, filePath) {
-  if (global.gc) global.gc()  // 强制 GC（需要 --expose-gc）
-  await new Promise(resolve => setTimeout(resolve, 100))  // 等待 GC 完成
+  if (global.gc) global.gc()  // Force GC (requires --expose-gc)
+  await new Promise(resolve => setTimeout(resolve, 100))  // Wait for GC to complete
 
   const markdown = readFileSync(filePath, 'utf-8')
   const fileSize = (statSync(filePath).size / 1024).toFixed(2)
