@@ -1,0 +1,20 @@
+{
+  "name": "marknative-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cli-table3": "^0.6.5",
+    "marknative": "^0.1.0",
+    "skia-canvas": "^3.0.8"
+  },
+  "trustedDependencies": [
+    "skia-canvas"
+  ]
+}
